@@ -136,3 +136,13 @@ each service's `requirements.txt`.
 This repository is covered by
 [Tier 3: Example Integration](https://rugix.org/support-commitment/#tier-example-integration)
 of the Rugix Support Commitment.
+
+## Licensing
+
+The examples in this repository are licensed under either [MIT](LICENSE-MIT) or
+[Apache 2.0](LICENSE-APACHE) at your option. The third-party components that
+they use, listed in [LICENSES.md](LICENSES.md), keep their own licenses.
+
+Unless you explicitly state otherwise, any contribution intentionally submitted
+for inclusion in this project by you, as defined in the Apache 2.0 license,
+shall be dual licensed as above, without any additional terms or conditions.
